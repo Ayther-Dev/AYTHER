@@ -1,29 +1,80 @@
 # AYTHER — Monthly Development Report (Month YYYY)
 
-<!-- Use the previous calendar month in America/Argentina/Buenos_Aires. Summarize the month's most important result in one or two sentences. -->
+- **Reporting period** YYYY-MM
+- **Published** YYYY-MM-DD
+- **Organization** [Ayther-Dev](https://github.com/Ayther-Dev)
 
-## Releases and repository activity
+<!-- Use the previous calendar month in America/Argentina/Buenos_Aires. Set the publication date when the report is approved. -->
 
-| Project | Merged PRs | Prereleases | Latest release this month |
-| --- | ---: | ---: | --- |
-| Project name | | | |
+## 1. Executive Summary
 
-<!-- Count PRs by their merge date on the default branch and releases by their public publication date. Distinguish prereleases from stable releases. Link to tags or release pages. -->
+<!-- Summarize the main achievement, technical improvement, primary challenge, and next objective. -->
 
-## Progress by project
+## 2. Development Progress by Repository
 
-<!-- Give each active public project a short entry with specific changes and links to public PRs, commits, issues, or releases. Identify changes already available in published packages and features still in development. -->
+| Project | Status | Progress this month | Next step |
+| --- | --- | --- | --- |
+| [AYTHER Engine](https://github.com/Ayther-Dev/AYTHER-Engine) | | | |
+| [AYTHER Runtime](https://github.com/Ayther-Dev/AYTHER-Runtime) | | | |
+| [AYTHER SDK](https://github.com/Ayther-Dev/AYTHER-SDK) | | | |
+| [AYTHER Play CE](https://github.com/Ayther-Dev/AYTHER-Play-CE) | | | |
+| [AYTHER Tessera](https://github.com/Ayther-Dev/AYTHER-Tessera) | | | |
 
-## Maintenance and testing
+<!-- Use On Track, At Risk, Blocked, or Maintenance Only when supported. Add other active public repositories as needed. Identify the scope of published packages and work still on the default branch. -->
 
-<!-- Link to public changes in CI, reproducibility, packaging, documentation, or tests. Describe the scope of validation behind a result. -->
+## 3. Completed Milestones
 
-## Open work and priorities
+| Milestone | Repository | Public evidence | Result |
+| --- | --- | --- | --- |
+| | | | |
 
-<!-- Record publicly documented blockers. Distinguish committed priorities from suggestions. -->
+<!-- Include verified results and link to public PRs, commits, releases, or issues. -->
 
-## Thanks
+## 4. Maintenance and Infrastructure
 
-<!-- Thank contributors, testers, and sponsors. Link to https://github.com/sponsors/Ayther-Dev. -->
+### Maintenance
 
-<!-- Before publication, check dates, links, versions, and disclosure scope. Keep bookkeeping, receipts, sponsor account details, and unpublished project information in private records. -->
+<!-- Summarize fixes, dependencies, security work suitable for disclosure, performance, and compatibility. -->
+
+### Infrastructure
+
+<!-- Summarize CI, build and release automation, testing, and distribution. -->
+
+### Monthly Metrics
+
+| Project | PRs merged | Issues closed | Stable releases | Prereleases |
+| --- | ---: | ---: | ---: | ---: |
+| | | | | |
+
+<!-- Count default-branch PRs by merge date, issues by closure date, and releases by publication date. Include CI reliability or contributor counts when there is public evidence. -->
+
+## 5. Sponsorship and Sustainability
+
+<!-- Describe public development, infrastructure, documentation, and tooling that sponsorship helps sustain. Thank sponsors here. Keep bookkeeping, receipts, and account information in private records. -->
+
+## 6. Challenges and Blockers
+
+| Challenge | Impact | Mitigation | Status |
+| --- | --- | --- | --- |
+| | | | |
+
+<!-- Use public evidence and review the report for sensitive information before merging. -->
+
+## 7. Next Month's Priorities
+
+| Priority | Project | Expected outcome | Verification |
+| --- | --- | --- | --- |
+| | | | |
+
+<!-- Distinguish confirmed priorities from suggested work. -->
+
+## 8. Community and Contributions
+
+<!-- Summarize community feedback, contributions, first-time issues, or changes to public documentation and support. -->
+
+## 9. Useful Links
+
+- [AYTHER organization](https://github.com/Ayther-Dev)
+- [AYTHER main repository](https://github.com/Ayther-Dev/AYTHER)
+- [AYTHER website](https://ayther.dev)
+- [GitHub Sponsors](https://github.com/sponsors/Ayther-Dev)
